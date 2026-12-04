@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import OpportunityCard from "./components/OpportunityCard.jsx";import { useMemo, useState } from 'react';
 import { opportunities } from './data/opportunities.js';
 import OpportunityCard from './components/OpportunityCard.jsx';
 
